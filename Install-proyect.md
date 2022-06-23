@@ -1,1 +1,1 @@
-Welcome to the pruebagit wiki!
+clone repo in your local host and ejecut in browser
